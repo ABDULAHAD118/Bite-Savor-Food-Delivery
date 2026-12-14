@@ -32,7 +32,7 @@ const Footer = () => {
                 </div>
             </div>
             <hr />
-            <p className='footer-copyright'>© {new Date().getFullYear()} Bite Savor. All Rights Reserved.</p>
+            <p className='footer-copyright'>© {new Date().getFullYear()} Bite Savor. All Rights Reserved. Built by <a href='https://abdulahadhussain.com' style={{ color: 'inherit' }}>Abdulahad Hussain</a>.</p>
         </div>
     )
 }
